@@ -1,0 +1,3 @@
+[submodule "App/Resources/Personal"]
+	path = App/Resources/Personal
+	url = https://github.com/tchittesh/fitlog-personal.git

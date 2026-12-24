@@ -14,7 +14,7 @@ Open `FitLog.xcodeproj` in Xcode 16.2 or later, set your own team and bundle ID,
 
 Add your Claude API key and Strava API app details in the app's settings. They are stored in the iPhone's Keychain and never belong in this repository.
 
-Optional files in `App/Resources`, which git ignores: `personal.json` (starting goals and body details), `my-plan.json` and `presets.json` (workout plans). The app works without them.
+My own goals and plans live in a private submodule at `App/Resources/Personal`, which you can ignore: a plain `git clone` works, and the app runs without it. To use your own, put `personal.json` (starting goals and body details), `my-plan.json` and `presets.json` (workout plans) in that folder.
 
 ## Credits
 
