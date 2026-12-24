@@ -192,6 +192,19 @@ final class CoreTests: XCTestCase {
         XCTAssertTrue(DiffLine.reordered(w.entries.map(\.item.name), moved.entries.map(\.item.name)))
     }
 
+    func testGuides() throws {
+        let file = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appending(path: "../../../App/Resources/guides.json")
+        let g = try JSONDecoder().decode(GuideLibrary.self, from: Data(contentsOf: file))
+        for (name, target) in g.aliases { XCTAssertNotNil(g.guides[target], name) }
+        for name in g.tips.keys { XCTAssertFalse(try XCTUnwrap(g.guide(name)).steps.isEmpty, name) }
+        let rdl = try XCTUnwrap(g.guide("Barbell Romanian Deadlift"))
+        XCTAssertEqual(rdl.shown, "Romanian Deadlift"); XCTAssertTrue(rdl.isStandIn); XCTAssertEqual(rdl.images.count, 2)
+        XCTAssertEqual(g.guide("plank")?.isStandIn, false)
+        XCTAssertNil(g.guide("Made Up Exercise"))
+        XCTAssertTrue(try XCTUnwrap(g.photoURL("Plank/0.jpg")).absoluteString.hasSuffix("/exercises/Plank/0.jpg"))
+        XCTAssertEqual(GuideLibrary.videoSearch("Face Pull").absoluteString, "https://www.youtube.com/results?search_query=how%20to%20Face%20Pull%20proper%20form")
+    }
+
     func testGoalCheckAndDiff() {
         XCTAssertNoThrow(try GoalCheck.check(Macros(calories: 1900, protein: 145, carbs: 200, fat: 58), resting: 1506))
         XCTAssertThrowsError(try GoalCheck.check(Macros(calories: 1200, protein: 120, carbs: 90, fat: 40), resting: 1506))

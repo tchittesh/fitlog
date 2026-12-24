@@ -352,6 +352,7 @@ struct ExerciseHistoryView: View {
             }
         }
         .navigationTitle(name).navigationBarTitleDisplayMode(.inline)
+        .toolbar { GuideButton(name: name) }
         .task { entries = History.entries(name, in: context) }
     }
 }

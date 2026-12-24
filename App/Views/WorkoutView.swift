@@ -225,6 +225,7 @@ private struct ExerciseSection: View {
         } header: {
             HStack {
                 NavigationLink { ExerciseHistoryView(name: entry.name) } label: { Text(entry.name).font(.headline).textCase(nil) }
+                GuideButton(name: entry.name).font(.body)
                 Spacer()
                 Menu {
                     Picker("Track by", selection: $entry.kind) {
@@ -311,12 +312,16 @@ struct ExercisePicker: View {
                 if !term.isEmpty, !(yours + others.map(\.name)).contains(where: { $0.caseInsensitiveCompare(term) == .orderedSame }) {
                     Button("Add “\(term)”", systemImage: "plus") { choose(term, nil) }
                 }
-                if !mine.isEmpty { Section("Done before") { ForEach(mine, id: \.self) { n in Button(n) { choose(n, nil) }.foregroundStyle(.primary) } } }
+                if !mine.isEmpty { Section("Done before") { ForEach(mine, id: \.self) { n in HStack { Button(n) { choose(n, nil) }.foregroundStyle(.primary); Spacer(); GuideButton(name: n) } } } }
                 if !rest.isEmpty {
                     Section("All exercises") {
                         ForEach(rest, id: \.name) { e in
-                            Button { choose(e.name, e.kind) } label: {
-                                VStack(alignment: .leading) { Text(e.name).foregroundStyle(.primary); Text(e.muscle).font(.caption).foregroundStyle(.secondary) }
+                            HStack {
+                                Button { choose(e.name, e.kind) } label: {
+                                    VStack(alignment: .leading) { Text(e.name).foregroundStyle(.primary); Text(e.muscle).font(.caption).foregroundStyle(.secondary) }
+                                }
+                                Spacer()
+                                GuideButton(name: e.name)
                             }
                         }
                     }

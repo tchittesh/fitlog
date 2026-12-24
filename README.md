@@ -18,4 +18,4 @@ My own goals and plans live in a private submodule at `App/Resources/Personal`, 
 
 ## Credits
 
-Exercise names come from [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain).
+Exercise names and written steps come from [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (Unlicense). Photos are loaded from that project when you open a guide and are not included here.

@@ -72,7 +72,7 @@ struct PlanDayView: View {
     private var content: some View {
         List {
             ForEach(day.orderedItems) { item in
-                NavigationLink { ExerciseHistoryView(name: item.name) } label: { LabeledContent(item.name, value: item.targetText) }
+                NavigationLink { ExerciseHistoryView(name: item.name) } label: { HStack { GuideButton(name: item.name); LabeledContent(item.name, value: item.targetText) } }
             }
         }
         .navigationTitle(day.name)
@@ -173,8 +173,8 @@ struct PlanPreview: View {
             List {
                 ForEach(Array(plan.days.enumerated()), id: \.offset) { _, d in
                     Section(d.name) {
-                        ForEach(Array(d.items.enumerated()), id: \.offset) { i, item in
-                            LabeledContent(item.name, value: PlanItem(order: i, item: item).targetText)
+                        ForEach(Array(d.items.enumerated()), id: \.offset) { _, item in
+                            HStack { GuideButton(name: item.name); LabeledContent(item.name, value: item.targetText) }
                         }
                     }
                 }
