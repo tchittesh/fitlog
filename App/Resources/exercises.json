@@ -1,0 +1,4487 @@
+[
+{
+"name": "3/4 Sit-Up",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "90/90 Hamstring",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Ab Crunch Machine",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Ab Roller",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Adductor",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Adductor/Groin",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Advanced Kettlebell Windmill",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Air Bike",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "All Fours Quad Stretch",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Alternate Hammer Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Alternate Heel Touchers",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Alternate Incline Dumbbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Alternate Leg Diagonal Bound",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Alternating Cable Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Alternating Deltoid Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Alternating Floor Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Alternating Hang Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Alternating Hanging Knee Raises",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Alternating Kettlebell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Alternating Kettlebell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Alternating Renegade Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Alternating Split Squat Jumps",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Ankle Circles",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Ankle On The Knee",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "Anterior Tibialis-SMR",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Anti-Gravity Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Aqua Jogging",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Arm Circles",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Arnold Dumbbell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Around The Worlds",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Assault Runner",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Atlas Stone Trainer",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Atlas Stones",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Axle Deadlift",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Back Flyes - With Bands",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Backward Drag",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Backward Medicine Ball Throw",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Balance Board",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Ball Leg Curl",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Band Assisted Pull-Up",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Band Good Morning",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Band Good Morning (Pull Through)",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Band Hip Adductions",
+"muscle": "Adductors",
+"kind": "weighted"
+},
+{
+"name": "Band Pull Apart",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Band Skull Crusher",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Ab Rollout",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Barbell Ab Rollout - On Knees",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Barbell Bench Press - Medium Grip",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Barbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Curls Lying Against An Incline",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Deadlift",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Barbell Full Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Glute Bridge",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Barbell Guillotine Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Barbell Hack Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Hip Thrust",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Barbell Incline Bench Press - Medium Grip",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Barbell Incline Shoulder Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Barbell Lunge",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Rear Delt Row",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Barbell Rollout from Bench",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Barbell Seated Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Barbell Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Barbell Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Shrug Behind The Back",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Side Bend",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Barbell Side Split Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Squat To A Bench",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Step Ups",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Barbell Walking Lunge",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Battling Ropes",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Bear Crawl Sled Drags",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Behind Head Chest Stretch",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Bench Dips",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Bench Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Bench Press - Powerlifting",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Bench Press - With Bands",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Bench Press with Chains",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Bench Sprint",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Bent Over Barbell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Bent Over Dumbbell Rear Delt Raise With Head On Bench",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Bent Over Low-Pulley Side Lateral",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Bent Over One-Arm Long Bar Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Bent Over Two-Arm Long Bar Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Bent Over Two-Dumbbell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Bent Over Two-Dumbbell Row With Palms In",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Bent Press",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Bent-Arm Barbell Pullover",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Bent-Arm Dumbbell Pullover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Bent-Knee Hip Raise",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Bicycling",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Bicycling, Stationary",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Board Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Body Tricep Press",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Body-Up",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Bodyweight Flyes",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Bodyweight Mid Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Bodyweight Squat",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Bodyweight Walking Lunge",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Bosu Ball Cable Crunch With Side Bends",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Bottoms Up",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Bottoms-Up Clean From The Hang Position",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Box Jump (Multiple Response)",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Box Skip",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Box Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Box Squat with Bands",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Box Squat with Chains",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Brachialis-SMR",
+"muscle": "Biceps",
+"kind": "timed"
+},
+{
+"name": "Bradford/Rocky Presses",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Burpees",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Butt Kicks",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Butt Lift (Bridge)",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Butt-Ups",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Butterfly",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Cable Chest Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Cable Crossover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Cable Crunch",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Cable Deadlifts",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Cable Hammer Curls - Rope Attachment",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Cable Hip Adduction",
+"muscle": "Adductors",
+"kind": "weighted"
+},
+{
+"name": "Cable Incline Pushdown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Cable Incline Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Cable Internal Rotation",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Cable Iron Cross",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Cable Judo Flip",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Cable Lying Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Cable One Arm Tricep Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Cable Preacher Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Cable Rear Delt Fly",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Cable Reverse Crunch",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Cable Rope Overhead Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Cable Rope Rear-Delt Rows",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Cable Russian Twists",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Cable Seated Crunch",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Cable Seated Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Cable Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Cable Shrugs",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Cable Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Calf Press",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Calf Press On The Leg Press Machine",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Calf Raise On A Dumbbell",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Calf Raises - With Bands",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Calf Stretch Elbows Against Wall",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Calf Stretch Hands Against Wall",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Calf-Machine Shoulder Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Calves-SMR",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Car Deadlift",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Car Drivers",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Carioca Quick Step",
+"muscle": "Adductors",
+"kind": "bodyweight"
+},
+{
+"name": "Cat Stretch",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Catch and Overhead Throw",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Chain Handle Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Chain Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Chair Leg Extended Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Chair Lower Back Stretch",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Chair Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Chair Upper Body Stretch",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Chest And Front Of Shoulder Stretch",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Chest Push (multiple response)",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Chest Push (single response)",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Chest Push from 3 point stance",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Chest Push with Run Release",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Chest Stretch on Stability Ball",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Child's Pose",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Chin To Chest Stretch",
+"muscle": "Neck",
+"kind": "timed"
+},
+{
+"name": "Chin-Up",
+"muscle": "Lats",
+"kind": "bodyweight"
+},
+{
+"name": "Circus Bell",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Clean and Jerk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Clean and Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Clean Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Clean from Blocks",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Clean Pull",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Clean Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Clock Push-Up",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Close-Grip Barbell Bench Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Close-Grip Dumbbell Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Close-Grip EZ Bar Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Close-Grip EZ-Bar Curl with Band",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Close-Grip EZ-Bar Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Close-Grip Front Lat Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Close-Grip Push-Up off of a Dumbbell",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Close-Grip Standing Barbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Cocoons",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Conan's Wheel",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Concentration Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Cross Body Hammer Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Cross Over - With Bands",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Cross-Body Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Crucifix",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Crunch - Hands Overhead",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Crunch - Legs On Exercise Ball",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Crunches",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Cuban Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dead Bug",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Deadlift with Bands",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Deadlift with Chains",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Decline Barbell Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Decline Close-Grip Bench To Skull Crusher",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Decline Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Decline Dumbbell Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Decline Dumbbell Flyes",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Decline Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Decline EZ Bar Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Decline Oblique Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Decline Push-Up",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Decline Reverse Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Decline Smith Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Deficit Deadlift",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Depth Jump Leap",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dip Machine",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Dips - Chest Version",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Dips - Triceps Version",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Donkey Calf Raises",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Double Kettlebell Alternating Hang Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Double Kettlebell Jerk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Double Kettlebell Push Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Double Kettlebell Snatch",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Double Kettlebell Windmill",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Double Leg Butt Kick",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Downward Facing Balance",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "Drag Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Drop Push",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Alternate Bicep Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Bench Press with Neutral Grip",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Bicep Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Floor Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Flyes",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Incline Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Incline Shoulder Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Lunges",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Lying One-Arm Rear Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Lying Pronation",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Lying Rear Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Lying Supination",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell One-Arm Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell One-Arm Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell One-Arm Upright Row",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Prone Incline Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Rear Lunge",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Scaption",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Seated Box Jump",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Seated One-Leg Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Side Bend",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Squat To A Bench",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Step Ups",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Dumbbell Tricep Extension -Pronated Grip",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Dynamic Back Stretch",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Dynamic Chest Stretch",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Elbow Circles",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Elbow to Knee",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Elbows Back",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Elevated Back Lunge",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Elevated Cable Rows",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Elliptical Trainer",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Exercise Ball Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Exercise Ball Pull-In",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Extended Range One-Arm Kettlebell Floor Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "External Rotation",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "External Rotation with Band",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "External Rotation with Cable",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "EZ-Bar Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "EZ-Bar Skullcrusher",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Face Pull",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Fan Bike",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Farmer's Walk",
+"muscle": "Forearms",
+"kind": "timed"
+},
+{
+"name": "Fast Skipping",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Finger Curls",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Flat Bench Cable Flyes",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Flat Bench Leg Pull-In",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Flat Bench Lying Leg Raise",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Flexor Incline Dumbbell Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Floor Glute-Ham Raise",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Floor Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Floor Press with Chains",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Flutter Kicks",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Foot-SMR",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Forward Drag with Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Frankenstein Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Freehand Jump Squat",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Frog Hops",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Frog Sit-Ups",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Front Barbell Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Front Barbell Squat To A Bench",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Front Box Jump",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Front Cable Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Front Cone Hops (or hurdle hops)",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Front Dumbbell Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Front Incline Dumbbell Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Front Leg Raises",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Front Plate Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Front Raise And Pullover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Front Squat (Clean Grip)",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Front Squats With Two Kettlebells",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Front Two-Dumbbell Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Full Range-Of-Motion Lat Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Gironda Sternum Chins",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Glute Ham Raise",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Glute Kickback",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Goblet Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Good Morning",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Good Morning off Pins",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Gorilla Chin/Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Groin and Back Stretch",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Groiners",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Hack Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Hammer Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Hammer Grip Incline DB Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Hamstring Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Hamstring-SMR",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Handstand Push-Ups",
+"muscle": "Shoulders",
+"kind": "bodyweight"
+},
+{
+"name": "Hang Clean",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Hang Clean - Below the Knees",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Hang Snatch",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Hang Snatch - Below Knees",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Hanging Bar Good Morning",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Hanging Leg Raise",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Hanging Pike",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Heaving Snatch Balance",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Heavy Bag Thrust",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "High Cable Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "High Knees",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Hiking",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Hill Sprints",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Hip Circles (prone)",
+"muscle": "Abductors",
+"kind": "timed"
+},
+{
+"name": "Hip Extension with Bands",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Hip Flexion with Band",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Hip Lift with Band",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Hug A Ball",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Hug Knees To Chest",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Hurdle Hops",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Hyperextensions (Back Extensions)",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Hyperextensions With No Hyperextension Bench",
+"muscle": "Lower back",
+"kind": "bodyweight"
+},
+{
+"name": "Iliotibial Tract-SMR",
+"muscle": "Abductors",
+"kind": "timed"
+},
+{
+"name": "Inchworm",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Incline Barbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Incline Bench Pull",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Incline Cable Chest Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Cable Flye",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Dumbbell Bench With Palms Facing In",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Dumbbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Incline Dumbbell Flyes",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Dumbbell Flyes - With A Twist",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Dumbbell Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Hammer Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Incline Inner Biceps Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Incline Push-Up",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Incline Push-Up Close-Grip",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Incline Push-Up Depth Jump",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Incline Push-Up Medium",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Incline Push-Up Reverse Grip",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Incline Push-Up Wide",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Intermediate Groin Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Intermediate Hip Flexor and Quad Stretch",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Internal Rotation with Band",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Inverted Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Inverted Row with Straps",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Iron Cross",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Iron Crosses (stretch)",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Isometric Chest Squeezes",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Isometric Neck Exercise - Front And Back",
+"muscle": "Neck",
+"kind": "timed"
+},
+{
+"name": "Isometric Neck Exercise - Sides",
+"muscle": "Neck",
+"kind": "timed"
+},
+{
+"name": "Isometric Wipers",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "IT Band and Glute Stretch",
+"muscle": "Abductors",
+"kind": "timed"
+},
+{
+"name": "Jackknife Sit-Up",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Janda Sit-Up",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Jefferson Squats",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Jerk Balance",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Jerk Dip Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "JM Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Jogging, Treadmill",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Jumping Jacks",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Keg Load",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Arnold Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Dead Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Figure 8",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Halo",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Halo with Overhead Extension",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Hang Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell One-Legged Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Overhead Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Pass Between The Legs",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Pirate Ships",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Pistol Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Seated Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Seesaw Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Sumo High Pull",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Thruster",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Turkish Get-Up (Lunge style)",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Turkish Get-Up (Squat style)",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Kettlebell Windmill",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Kickboard Swimming",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Kipping Muscle Up",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Knee Across The Body",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "Knee Circles",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Knee Tuck Jump",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Knee/Hip Raise On Parallel Bars",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Kneeling Arm Drill",
+"muscle": "Shoulders",
+"kind": "bodyweight"
+},
+{
+"name": "Kneeling Cable Crunch With Alternating Oblique Twists",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Kneeling Cable Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Kneeling Forearm Stretch",
+"muscle": "Forearms",
+"kind": "timed"
+},
+{
+"name": "Kneeling High Pulley Row",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Kneeling Hip Flexor",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Kneeling Jump Squat",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Kneeling Single-Arm High Pulley Row",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Kneeling Squat",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Landmine 180's",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Landmine Linear Jammer",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Lateral Bound",
+"muscle": "Adductors",
+"kind": "bodyweight"
+},
+{
+"name": "Lateral Box Jump",
+"muscle": "Adductors",
+"kind": "weighted"
+},
+{
+"name": "Lateral Cone Hops",
+"muscle": "Adductors",
+"kind": "weighted"
+},
+{
+"name": "Lateral Raise - With Bands",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Latissimus Dorsi-SMR",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Leg Extensions",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Leg Lift",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Leg Press",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Leg Pull-In",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Leg-Over Floor Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Leg-Up Hamstring Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Leverage Chest Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Leverage Deadlift",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Leverage Decline Chest Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Leverage High Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Leverage Incline Chest Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Leverage Iso Row",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Leverage Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Leverage Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Linear 3-Part Start Technique",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Linear Acceleration Wall Drill",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Linear Depth Jump",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Log Lift",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "London Bridges",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Looking At Ceiling",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Low Cable Crossover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Low Cable Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Low Pulley Row To Neck",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Lower Back Curl",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Lower Back-SMR",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Lunge Pass Through",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Lunge Sprint",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Bent Leg Groin",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Lying Cable Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Cambered Barbell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Lying Close-Grip Bar Curl On High Pulley",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Close-Grip Barbell Triceps Extension Behind The Head",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Close-Grip Barbell Triceps Press To Chin",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Crossover",
+"muscle": "Abductors",
+"kind": "timed"
+},
+{
+"name": "Lying Dumbbell Tricep Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Face Down Plate Neck Resistance",
+"muscle": "Neck",
+"kind": "weighted"
+},
+{
+"name": "Lying Face Up Plate Neck Resistance",
+"muscle": "Neck",
+"kind": "weighted"
+},
+{
+"name": "Lying Glute",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "Lying Hamstring",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Lying High Bench Barbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Lying Leg Curls",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Lying Machine Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Lying One-Arm Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Lying Prone Quadriceps",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Lying Rear Delt Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Lying Supine Dumbbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Lying T-Bar Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Lying Triceps Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Machine Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Machine Bicep Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Machine Preacher Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Machine Shoulder (Military) Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Machine Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Medicine Ball Chest Pass",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Medicine Ball Full Twist",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Medicine Ball Scoop Throw",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Middle Back Shrug",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Middle Back Stretch",
+"muscle": "Middle back",
+"kind": "timed"
+},
+{
+"name": "Mixed Grip Chin",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Monster Walk",
+"muscle": "Abductors",
+"kind": "weighted"
+},
+{
+"name": "Mountain Climbers",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Moving Claw Series",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Muscle Snatch",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Muscle Up",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Narrow Stance Hack Squats",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Narrow Stance Leg Press",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Narrow Stance Squats",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Natural Glute Ham Raise",
+"muscle": "Hamstrings",
+"kind": "bodyweight"
+},
+{
+"name": "Neck Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Neck-SMR",
+"muscle": "Neck",
+"kind": "timed"
+},
+{
+"name": "Oblique Crunches",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Oblique Crunches - On The Floor",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Olympic Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "On Your Side Quad Stretch",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "On-Your-Back Quad Stretch",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "One Arm Against Wall",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "One Arm Chin-Up",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "One Arm Dumbbell Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "One Arm Dumbbell Preacher Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "One Arm Floor Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "One Arm Lat Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "One Arm Pronated Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "One Arm Supinated Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "One Half Locust",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "One Handed Hang",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "One Knee To Chest",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "One Leg Barbell Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Dumbbell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Flat Bench Dumbbell Flye",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "One-Arm High-Pulley Cable Side Bends",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Incline Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Clean and Jerk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Floor Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Jerk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Military Press To The Side",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Para Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Push Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Snatch",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Split Jerk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Split Snatch",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Kettlebell Swings",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Long Bar Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Medicine Ball Slam",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Open Palm Kettlebell Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Overhead Kettlebell Squats",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Side Deadlift",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "One-Arm Side Laterals",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "One-Legged Cable Kickback",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Open Palm Kettlebell Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Otis-Up",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Overhead Cable Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Overhead Lat",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Overhead Slam",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Overhead Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Overhead Stretch",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Overhead Triceps",
+"muscle": "Triceps",
+"kind": "timed"
+},
+{
+"name": "Pallof Press",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Pallof Press With Rotation",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Palms-Down Dumbbell Wrist Curl Over A Bench",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Palms-Down Wrist Curl Over A Bench",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Palms-Up Barbell Wrist Curl Over A Bench",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Palms-Up Dumbbell Wrist Curl Over A Bench",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Parallel Bar Dip",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Pelvic Tilt Into Bridge",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Peroneals Stretch",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Peroneals-SMR",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Physioball Hip Bridge",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Pin Presses",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Piriformis-SMR",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "Plank",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Plate Pinch",
+"muscle": "Forearms",
+"kind": "timed"
+},
+{
+"name": "Plate Twist",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Platform Hamstring Slides",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Plie Dumbbell Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Plyo Kettlebell Pushups",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Plyo Push-up",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Posterior Tibialis Stretch",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Power Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Power Clean from Blocks",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Power Jerk",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Power Partials",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Power Snatch",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Power Snatch from Blocks",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Power Stairs",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Preacher Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Preacher Hammer Dumbbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Press Sit-Up",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Prone Manual Hamstring",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Prowler Sprint",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Pull Through",
+"muscle": "Glutes",
+"kind": "weighted"
+},
+{
+"name": "Pullups",
+"muscle": "Lats",
+"kind": "bodyweight"
+},
+{
+"name": "Push Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Push Press - Behind the Neck",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Push Up to Side Plank",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Push-Up Wide",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Push-Ups - Close Triceps Position",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Push-Ups With Feet Elevated",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Push-Ups With Feet On An Exercise Ball",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Pushups",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Pushups (Close and Wide Hand Positions)",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Pyramid",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Quad Stretch",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Quadriceps-SMR",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Quick Leap",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Rack Delivery",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Rack Pull with Bands",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Rack Pulls",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Rear Leg Raises",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Recumbent Bike",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Return Push from Stance",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Reverse Band Bench Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Band Box Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Band Deadlift",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Reverse Band Power Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Band Sumo Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Reverse Barbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Barbell Preacher Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Cable Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Reverse Flyes",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Reverse Flyes With External Rotation",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Reverse Grip Bent-Over Rows",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Reverse Grip Triceps Pushdown",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Hyperextension",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Reverse Lunge with Torso Rotation",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Reverse Machine Flyes",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Reverse Plate Curls",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Reverse Triceps Bench Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Rhomboids-SMR",
+"muscle": "Middle back",
+"kind": "timed"
+},
+{
+"name": "Rickshaw Carry",
+"muscle": "Forearms",
+"kind": "timed"
+},
+{
+"name": "Rickshaw Deadlift",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Ring Dips",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Rocket Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Rocking Standing Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Rocky Pull-Ups/Pulldowns",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Romanian Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Romanian Deadlift from Deficit",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Rope Climb",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Rope Crunch",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Rope Jumping",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Rope Straight-Arm Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Round The World Shoulder Stretch",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Rowing, On Water",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Rowing, Stationary",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Rucking",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Runner's Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Running, Outdoor",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Running, Treadmill",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Russian Twist",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Sandbag Load",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Scapular Pull-Up",
+"muscle": "Traps",
+"kind": "bodyweight"
+},
+{
+"name": "Scissor Kick",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Scissors Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Seated Band Hamstring Curl",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Seated Barbell Military Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Seated Barbell Twist",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Seated Bent-Over One-Arm Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Seated Bent-Over Rear Delt Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Seated Biceps",
+"muscle": "Biceps",
+"kind": "timed"
+},
+{
+"name": "Seated Cable Rows",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Seated Cable Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Seated Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Seated Calf Stretch",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Seated Close-Grip Concentration Barbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Seated Dumbbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Seated Dumbbell Inner Biceps Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Seated Dumbbell Palms-Down Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Seated Dumbbell Palms-Up Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Seated Dumbbell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Seated Flat Bench Leg Pull-In",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Seated Floor Hamstring Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Seated Front Deltoid",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Seated Glute",
+"muscle": "Glutes",
+"kind": "timed"
+},
+{
+"name": "Seated Good Mornings",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Seated Hamstring",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Seated Hamstring and Calf Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Seated Head Harness Neck Resistance",
+"muscle": "Neck",
+"kind": "weighted"
+},
+{
+"name": "Seated Leg Curl",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Seated Leg Tucks",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Seated One-arm Cable Pulley Rows",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Seated One-Arm Dumbbell Palms-Down Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Seated One-Arm Dumbbell Palms-Up Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Seated Overhead Stretch",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Seated Palm-Up Barbell Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Seated Palms-Down Barbell Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Seated Side Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Seated Spinal Twist",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Seated Triceps Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Seated Two-Arm Palms-Up Low-Pulley Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "See-Saw Press (Alternating Side Press)",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Shadow Boxing",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Shotgun Row",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Shoulder Circles",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Shoulder Press - With Bands",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Shoulder Raise",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Shoulder Stretch",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Shuttle Runs",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Side Bridge",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Side Hop-Sprint",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Side Jackknife",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Side Lateral Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Side Laterals to Front Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Side Leg Raises",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Side Lying Groin Stretch",
+"muscle": "Adductors",
+"kind": "timed"
+},
+{
+"name": "Side Neck Stretch",
+"muscle": "Neck",
+"kind": "timed"
+},
+{
+"name": "Side Standing Long Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Side to Side Box Shuffle",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Side To Side Chins",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Side Wrist Pull",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "Side-Lying Floor Stretch",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Single Dumbbell Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Single Leg Butt Kick",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Single Leg Glute Bridge",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Single Leg Push-off",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Single-Arm Cable Crossover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Single-Arm Linear Jammer",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Single-Arm Push-Up",
+"muscle": "Chest",
+"kind": "bodyweight"
+},
+{
+"name": "Single-Cone Sprint Drill",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Single-Leg High Box Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Single-Leg Hop Progression",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Single-Leg Lateral Hop",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Single-Leg Leg Extension",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Single-Leg Stride Jump",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Sit Squats",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Sit-Up",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Skating",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Sled Drag - Harness",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Sled Overhead Backward Walk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Sled Overhead Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Sled Push",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Sled Reverse Flye",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Sled Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Sledgehammer Swings",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Smith Incline Shoulder Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Behind the Back Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Bent Over Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Close-Grip Bench Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Decline Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Hang Power Clean",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Hip Raise",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Incline Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Leg Press",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine One-Arm Upright Row",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Overhead Shoulder Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Pistol Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Reverse Calf Raises",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Stiff-Legged Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Smith Machine Upright Row",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Smith Single-Leg Split Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Snatch",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Snatch Balance",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Snatch Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Snatch from Blocks",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Snatch Pull",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Snatch Shrug",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Speed Band Overhead Triceps",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Speed Box Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Speed Squats",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Spell Caster",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Spider Crawl",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Spider Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Spinal Stretch",
+"muscle": "Middle back",
+"kind": "timed"
+},
+{
+"name": "Split Clean",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Split Jerk",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Split Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Split Snatch",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Split Squat with Dumbbells",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Sprints",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Squat Jerk",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Squat with Bands",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Squat with Chains",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Squat with Plate Movers",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Squats - With Bands",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Stairmaster",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Standing Alternating Dumbbell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Barbell Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Standing Barbell Press Behind Neck",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Bent-Over Two-Arm Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Biceps Cable Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Biceps Stretch",
+"muscle": "Biceps",
+"kind": "timed"
+},
+{
+"name": "Standing Bradford Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Cable Chest Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Standing Cable Lift",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Standing Cable Wood Chop",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Standing Calf Raises",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Standing Concentration Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Dumbbell Calf Raise",
+"muscle": "Calves",
+"kind": "weighted"
+},
+{
+"name": "Standing Dumbbell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Dumbbell Reverse Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Dumbbell Upright Row",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Standing Elevated Quad Stretch",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Standing Front Barbell Raise Over Head",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Gastrocnemius Calf Stretch",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Standing Hamstring and Calf Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Standing Hip Circles",
+"muscle": "Abductors",
+"kind": "timed"
+},
+{
+"name": "Standing Hip Flexors",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Standing Inner-Biceps Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Lateral Stretch",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Standing Leg Curl",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Standing Long Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Standing Low-Pulley Deltoid Raise",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Low-Pulley One-Arm Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Military Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Olympic Plate Hand Squeeze",
+"muscle": "Forearms",
+"kind": "timed"
+},
+{
+"name": "Standing One-Arm Cable Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Standing One-Arm Dumbbell Curl Over Incline Bench",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Standing One-Arm Dumbbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Overhead Barbell Triceps Extension",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Standing Palm-In One-Arm Dumbbell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Palms-In Dumbbell Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Standing Pelvic Tilt",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Standing Rope Crunch",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Standing Soleus And Achilles Stretch",
+"muscle": "Calves",
+"kind": "timed"
+},
+{
+"name": "Standing Toe Touches",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Standing Towel Triceps Extension",
+"muscle": "Triceps",
+"kind": "bodyweight"
+},
+{
+"name": "Standing Two-Arm Overhead Throw",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Star Jump",
+"muscle": "Quadriceps",
+"kind": "bodyweight"
+},
+{
+"name": "Step Mill",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Step-up with Knee Raise",
+"muscle": "Glutes",
+"kind": "bodyweight"
+},
+{
+"name": "Stiff Leg Barbell Good Morning",
+"muscle": "Lower back",
+"kind": "weighted"
+},
+{
+"name": "Stiff-Legged Barbell Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Stiff-Legged Dumbbell Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Stomach Vacuum",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Straight Bar Bench Mid Rows",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Straight Raises on Incline Bench",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Straight-Arm Dumbbell Pullover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Straight-Arm Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Stride Jump Crossover",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Sumo Deadlift",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Sumo Deadlift with Bands",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Sumo Deadlift with Chains",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Superman",
+"muscle": "Lower back",
+"kind": "timed"
+},
+{
+"name": "Supine Chest Throw",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Supine One-Arm Overhead Throw",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Supine Two-Arm Overhead Throw",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Suspended Fallout",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Suspended Push-Up",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Suspended Reverse Crunch",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Suspended Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Suspended Split Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Svend Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Swimming, Backstroke",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Swimming, Breaststroke",
+"muscle": "Chest",
+"kind": "timed"
+},
+{
+"name": "Swimming, Butterfly",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "Swimming, Freestyle",
+"muscle": "Lats",
+"kind": "timed"
+},
+{
+"name": "T-Bar Row with Handle",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Tate Press",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "The Straddle",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Thigh Abductor",
+"muscle": "Abductors",
+"kind": "weighted"
+},
+{
+"name": "Thigh Adductor",
+"muscle": "Adductors",
+"kind": "weighted"
+},
+{
+"name": "Tire Flip",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Toe Touchers",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Torso Rotation",
+"muscle": "Abdominals",
+"kind": "timed"
+},
+{
+"name": "Trail Running/Walking",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Trap Bar Deadlift",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Tricep Dumbbell Kickback",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Tricep Side Stretch",
+"muscle": "Triceps",
+"kind": "timed"
+},
+{
+"name": "Triceps Overhead Extension with Rope",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Triceps Pushdown",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Triceps Pushdown - Rope Attachment",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Triceps Pushdown - V-Bar Attachment",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Triceps Stretch",
+"muscle": "Triceps",
+"kind": "timed"
+},
+{
+"name": "Tuck Crunch",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Two-Arm Dumbbell Preacher Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Two-Arm Kettlebell Clean",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Two-Arm Kettlebell Jerk",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Two-Arm Kettlebell Military Press",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Two-Arm Kettlebell Row",
+"muscle": "Middle back",
+"kind": "weighted"
+},
+{
+"name": "Underhand Cable Pulldowns",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Upper Back Stretch",
+"muscle": "Middle back",
+"kind": "timed"
+},
+{
+"name": "Upper Back-Leg Grab",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Upright Barbell Row",
+"muscle": "Shoulders",
+"kind": "weighted"
+},
+{
+"name": "Upright Cable Row",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Upright Row - With Bands",
+"muscle": "Traps",
+"kind": "weighted"
+},
+{
+"name": "Upward Stretch",
+"muscle": "Shoulders",
+"kind": "timed"
+},
+{
+"name": "V-Bar Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "V-Bar Pullup",
+"muscle": "Lats",
+"kind": "bodyweight"
+},
+{
+"name": "Vertical Swing",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Walking, Outdoor",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Walking, Treadmill",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Weighted Ball Hyperextension",
+"muscle": "Lower back",
+"kind": "bodyweight"
+},
+{
+"name": "Weighted Ball Side Bend",
+"muscle": "Abdominals",
+"kind": "bodyweight"
+},
+{
+"name": "Weighted Bench Dip",
+"muscle": "Triceps",
+"kind": "weighted"
+},
+{
+"name": "Weighted Crunches",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Weighted Jump Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Weighted Pull Ups",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Weighted Sissy Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Weighted Sit-Ups - With Bands",
+"muscle": "Abdominals",
+"kind": "weighted"
+},
+{
+"name": "Weighted Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Wide Stance Barbell Squat",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Wide Stance Stiff Legs",
+"muscle": "Hamstrings",
+"kind": "weighted"
+},
+{
+"name": "Wide-Grip Barbell Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Wide-Grip Decline Barbell Bench Press",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Wide-Grip Decline Barbell Pullover",
+"muscle": "Chest",
+"kind": "weighted"
+},
+{
+"name": "Wide-Grip Lat Pulldown",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Wide-Grip Pulldown Behind The Neck",
+"muscle": "Lats",
+"kind": "weighted"
+},
+{
+"name": "Wide-Grip Rear Pull-Up",
+"muscle": "Lats",
+"kind": "bodyweight"
+},
+{
+"name": "Wide-Grip Standing Barbell Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Windmills",
+"muscle": "Abductors",
+"kind": "timed"
+},
+{
+"name": "World's Greatest Stretch",
+"muscle": "Hamstrings",
+"kind": "timed"
+},
+{
+"name": "Wrist Circles",
+"muscle": "Forearms",
+"kind": "timed"
+},
+{
+"name": "Wrist Roller",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Wrist Rotations with Straight Bar",
+"muscle": "Forearms",
+"kind": "weighted"
+},
+{
+"name": "Yoke Walk",
+"muscle": "Quadriceps",
+"kind": "timed"
+},
+{
+"name": "Zercher Squats",
+"muscle": "Quadriceps",
+"kind": "weighted"
+},
+{
+"name": "Zottman Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+},
+{
+"name": "Zottman Preacher Curl",
+"muscle": "Biceps",
+"kind": "weighted"
+}
+]

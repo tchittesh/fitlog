@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Personal: starting goals, body details and training plan
+App/Resources/personal.json
+App/Resources/my-plan.json
+# Workout plans copied from jefit.com, not ours to publish. Rebuild with FitnessCore's plan-tool.
+App/Resources/presets.json
+# Exports and keys
+*.csv
+.env*
+*.p8
+*.mobileprovision
