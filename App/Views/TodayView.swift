@@ -49,6 +49,7 @@ struct TodayView: View {
                 Section("Workout") {
                     if let active = workouts.first(where: { $0.finishedAt == nil }) {
                         Button { open = active } label: { Label("Resume \(active.name)", systemImage: "play.fill") }
+                        CancelWorkoutButton(workout: active)
                     } else if let day = nextDay {
                         VStack(alignment: .leading, spacing: 4) {
                             Text(day.name).font(.headline)

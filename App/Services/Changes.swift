@@ -95,6 +95,9 @@ extension Workout {
         notes = draft.notes
         try? context.save()
     }
+    var setsLeft: Int { exercises.reduce(0) { $0 + $1.sets.filter { !$0.done }.count } }
+    /// Something would be lost by canceling.
+    var hasProgress: Bool { !notes.isEmpty || exercises.contains { !$0.note.isEmpty || $0.sets.contains(where: \.done) } }
     @MainActor func revised(_ remaining: [ExercisePrescription], reason: String, in context: ModelContext) throws -> WorkoutDraft {
         let names = ExerciseNames(context)
         return try draft.revised(remaining, reason: reason, resolve: names.resolve) { item in

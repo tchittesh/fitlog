@@ -62,12 +62,13 @@ struct WorkoutView: View {
     @State private var adjusting: AdjustRequest?
     @State private var swapping: ExerciseEntry?
     @State private var undo: (before: WorkoutDraft, after: WorkoutDraft)?
-    @State private var confirmDiscard = false
+    @State private var confirmFinish = false
     @FocusState private var editing: Bool
 
     var body: some View {
         NavigationStack {
             List {
+                Section { CancelWorkoutButton(workout: workout) { stopRest(); dismiss() } }
                 Section {
                     Button("Adjust this workout", systemImage: "wand.and.stars") { editing = false; adjusting = AdjustRequest(exercise: nil) }
                     if let undo, workout.draft == undo.after {
@@ -80,14 +81,13 @@ struct WorkoutView: View {
                 }
                 Button("Add exercise", systemImage: "plus") { adding = true }
                 Section("Workout notes") { TextField("How did it go?", text: $workout.notes, axis: .vertical).focused($editing) }
-                Button("Discard workout", role: .destructive) { confirmDiscard = true }
             }
             .scrollDismissesKeyboard(.interactively)
             .navigationTitle(workout.name).navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Minimize", systemImage: "chevron.down") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Finish", action: finish).disabled(!workout.exercises.contains { $0.sets.contains(where: \.done) })
+                    Button("Finish") { editing = false; confirmFinish = true }.disabled(!workout.exercises.contains { $0.sets.contains(where: \.done) })
                 }
                 ToolbarItemGroup(placement: .keyboard) { Spacer(); Button("Done") { editing = false } }
             }
@@ -95,8 +95,12 @@ struct WorkoutView: View {
             .sheet(isPresented: $adding) { ExercisePicker { name, kind in WorkoutBuilder.add(name, kind, to: workout, in: context) } }
             .sheet(item: $adjusting) { r in AdjustWorkoutView(workout: workout, exercise: r.exercise) { change($0) } }
             .sheet(item: $swapping) { e in ExercisePicker(title: "Swap \(e.name)") { name, kind in swap(e, name, kind) } }
-            .confirmationDialog("Discard this workout and its sets?", isPresented: $confirmDiscard, titleVisibility: .visible) {
-                Button("Discard", role: .destructive) { stopRest(); dismiss(); context.deleteAfterDismissal(workout) }
+            .confirmationDialog("Finish this workout?", isPresented: $confirmFinish, titleVisibility: .visible) {
+                Button("Finish workout", action: finish)
+                Button("Keep going", role: .cancel) {}
+            } message: {
+                let left = workout.setsLeft
+                Text(left == 0 ? "Every set is done." : "\(left) \(left == 1 ? "set isn't" : "sets aren't") done and won't be saved.")
             }
         }
     }
@@ -155,6 +159,27 @@ struct WorkoutView: View {
     private func stopRest() {
         restEnd = nil
         UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["rest"])
+    }
+}
+
+/// Deletes a workout under way. Asks first only if something would be lost.
+struct CancelWorkoutButton: View {
+    var workout: Workout
+    var onCancel: () -> Void = {}
+    @Environment(\.modelContext) private var context
+    @State private var confirm = false
+    var body: some View {
+        Button("Cancel workout", systemImage: "xmark.circle", role: .destructive) { if workout.hasProgress { confirm = true } else { cancel() } }
+            .foregroundStyle(.red)
+            .confirmationDialog("Cancel this workout?", isPresented: $confirm, titleVisibility: .visible) {
+                Button("Delete workout", role: .destructive, action: cancel)
+                Button("Keep workout", role: .cancel) {}
+            } message: { Text("The sets and notes you've logged in it will be deleted.") }
+    }
+    private func cancel() {
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["rest"])
+        onCancel()
+        context.deleteAfterDismissal(workout)
     }
 }
 

@@ -16,7 +16,7 @@ struct TrainView: View {
         NavigationStack {
             List {
                 if let w = unfinished.first {
-                    Section { Button { open = w } label: { Label("Resume \(w.name)", systemImage: "play.fill") } }
+                    Section { Button { open = w } label: { Label("Resume \(w.name)", systemImage: "play.fill") }; CancelWorkoutButton(workout: w) }
                 }
                 Section(active.first?.name ?? "Plan") {
                     ForEach(active.first?.orderedDays ?? []) { day in
@@ -31,7 +31,8 @@ struct TrainView: View {
                     Button(active.isEmpty ? "Choose a plan" : "Change or import plan") { showPlans = true }
                 }
                 Section {
-                    Button("Start an empty workout", systemImage: "plus") { open = unfinished.first ?? WorkoutBuilder.blank(in: context) }
+                    // One workout at a time: with one under way, the Resume button above is the way in.
+                    if unfinished.isEmpty { Button("Start an empty workout", systemImage: "plus") { open = WorkoutBuilder.blank(in: context) } }
                     Button("Log volleyball or other activity", systemImage: "figure.volleyball") { showActivity = true }
                 }
                 if !activities.isEmpty {
@@ -58,13 +59,14 @@ struct TrainView: View {
             .fullScreenCover(item: $open) { WorkoutView(workout: $0) }
         }
     }
-    /// One workout at a time: an unfinished one is resumed rather than replaced.
+    /// The button that calls this says Resume when a workout is under way.
     private func start(_ day: PlanDay) { open = unfinished.first ?? WorkoutBuilder.start(day, in: context) }
 }
 
 struct PlanDayView: View {
     var day: PlanDay
     var start: () -> Void
+    @Query(filter: #Predicate<Workout> { $0.finishedAt == nil }) private var unfinished: [Workout]
     var body: some View {
         // The coach can remove a day while this screen is open.
         if day.modelContext == nil || day.isDeleted { ContentUnavailableView("This day was removed from your plan", systemImage: "calendar") } else { content }
@@ -77,8 +79,12 @@ struct PlanDayView: View {
         }
         .navigationTitle(day.name)
         .safeAreaInset(edge: .bottom) {
-            Button(action: start) { Text("Start workout").frame(maxWidth: .infinity) }
-                .buttonStyle(.borderedProminent).controlSize(.large).padding()
+            VStack(spacing: 8) {
+                if let w = unfinished.first { Text("\(w.name) is in progress. Finish or cancel it to start another.").font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center) }
+                Button(action: start) { Text(unfinished.first.map { "Resume \($0.name)" } ?? "Start workout").frame(maxWidth: .infinity) }
+                    .buttonStyle(.borderedProminent).controlSize(.large)
+            }
+            .padding().background(.bar)
         }
     }
 }
